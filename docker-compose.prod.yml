@@ -55,7 +55,7 @@ services:
 
   # PHPMyAdmin en producción se bindea solo a 127.0.0.1 para que nadie lo husmee
   phpmyadmin:
-    image: phpmyadmin/phpmyadmin:5.2.1 
+    image: phpmyadmin/phpmyadmin:5.2.3 
     restart: always
     container_name: laravel_phpmyadmin
     depends_on:
